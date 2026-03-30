@@ -81,9 +81,9 @@ const topics = [
     id: 10,
     title: "10. Time & Work",
     description: "Work efficiency, Pipes & Cisterns, Work & wages",
-    progress: 0,
-    totalLessons: 6,
-    completedLessons: 0,
+    progress: 100,
+    totalLessons: 1,
+    completedLessons: 1,
   },
   {
     id: 11,

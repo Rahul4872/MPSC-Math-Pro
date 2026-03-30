@@ -1,6 +1,7 @@
 import React from "react";
-import { Calculator, FunctionSquare, Sigma, Zap, Layers, Network, Lightbulb, Clock, CalendarDays } from "lucide-react";
+import { Calculator, FunctionSquare, Sigma, Zap, Layers, Network, Lightbulb, Clock, CalendarDays, Activity } from "lucide-react";
 import { quantMiscPracticeQuestions } from "./quantMiscPractice";
+import { mixtureContent } from "../content/mixtureContent";
 
 export const quantMiscLessons = [
   {
@@ -14,7 +15,7 @@ export const quantMiscLessons = [
           {/* Category 1 */}
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
             <h4 className="font-bold text-blue-800 text-lg mb-3">भाग १: मूलभूत नियम (Basic Rules)</h4>
-            <ul className="list-decimal pl-5 space-y-3 text-sm">
+            <ol className="list-decimal pl-5 space-y-3 text-sm">
               <li><strong>वर्तमान वय:</strong> नेहमी 'x' मानून सुरुवात करा. <br/><span className="text-slate-500">उदा. रामचे आजचे वय = x.</span></li>
               <li><strong>भविष्यातील वय:</strong> 't' वर्षांनंतर वय = x + t. <br/><span className="text-slate-500">उदा. रामचे 5 वर्षांनंतरचे वय = x + 5.</span></li>
               <li><strong>भूतकाळातील वय:</strong> 't' वर्षांपूर्वी वय = x - t. <br/><span className="text-slate-500">उदा. रामचे 3 वर्षांपूर्वीचे वय = x - 3.</span></li>
@@ -25,13 +26,13 @@ export const quantMiscLessons = [
               <li><strong>जन्माचे वय:</strong> जन्माच्या वेळी व्यक्तीचे वय 0 वर्षे असते. <br/><span className="text-slate-500">उदा. A आज 20 वर्षांचा आहे, तर त्याच्या जन्माच्या वेळी त्याचे वय 0 होते.</span></li>
               <li><strong>दुप्पट/तिप्पट:</strong> जर A चे वय B च्या दुप्पट असेल, तर A:B = 2:1. <br/><span className="text-slate-500">उदा. वडिलांचे वय मुलाच्या तिप्पट आहे ➔ वडील:मुलगा = 3:1.</span></li>
               <li><strong>अपूर्णांक पट:</strong> जर A चे वय B च्या 3/4 असेल, तर A:B = 3:4. <br/><span className="text-slate-500">उदा. A चे वय B च्या 2/5 आहे ➔ A:B = 2:5.</span></li>
-            </ul>
+            </ol>
           </div>
 
           {/* Category 2 */}
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
             <h4 className="font-bold text-blue-800 text-lg mb-3">भाग २: गुणोत्तर आणि प्रमाण ट्रिक्स (Ratio Tricks)</h4>
-            <ul className="list-decimal pl-5 space-y-3 text-sm" start={11}>
+            <ol className="list-decimal pl-5 space-y-3 text-sm" start={11}>
               <li><strong>Cross Multiplication Method:</strong> 1 युनिट = [t × (c - d)] ÷ |ad - bc|. (समीकरण न मांडता वय काढण्यासाठी). <br/><span className="text-slate-500">उदा. आज 3:4, 10 वर्षानंतर 4:5 ➔ 1 युनिट = [10(4-5)] / |15-16| = 10.</span></li>
               <li><strong>Difference Equalization:</strong> गुणोत्तरांमधील उभा फरक समान करण्यासाठी आडव्या फरकाने तिरकस गुणणे. <br/><span className="text-slate-500">उदा. 1:3 (फरक 2) आणि 1:2 (फरक 1) ➔ 1:2 ला 2 ने गुणा = 2:4.</span></li>
               <li><strong>गुणोत्तर व बेरीज:</strong> वयाचे गुणोत्तर a:b आणि बेरीज S असल्यास, 1 युनिट = S / (a+b). <br/><span className="text-slate-500">उदा. गुणोत्तर 2:3, बेरीज 50 ➔ 1 युनिट = 50/5 = 10.</span></li>
@@ -42,13 +43,13 @@ export const quantMiscLessons = [
               <li><strong>एकत्रित गुणोत्तर:</strong> जर A:B = a:b आणि B:C = c:d, तर A:B:C = ac : bc : bd. <br/><span className="text-slate-500">उदा. A:B=1:2, B:C=3:4 ➔ A:B:C = 3:6:8.</span></li>
               <li><strong>टक्केवारी गुणोत्तर (जास्त):</strong> A हा B पेक्षा 25% मोठा आहे ➔ A:B = 125:100 = 5:4. <br/><span className="text-slate-500">उदा. A हा B पेक्षा 50% मोठा आहे ➔ 150:100 = 3:2.</span></li>
               <li><strong>टक्केवारी गुणोत्तर (कमी):</strong> A हा B पेक्षा 20% लहान आहे ➔ A:B = 80:100 = 4:5. <br/><span className="text-slate-500">उदा. A हा B पेक्षा 25% लहान आहे ➔ 75:100 = 3:4.</span></li>
-            </ul>
+            </ol>
           </div>
 
           {/* Category 3 */}
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
             <h4 className="font-bold text-blue-800 text-lg mb-3">भाग ३: सरासरी वयावरील ट्रिक्स (Average Age Tricks)</h4>
-            <ul className="list-decimal pl-5 space-y-3 text-sm" start={21}>
+            <ol className="list-decimal pl-5 space-y-3 text-sm" start={21}>
               <li><strong>एकूण बेरीज:</strong> n व्यक्तींचे सरासरी वय A असल्यास, वयाची एकूण बेरीज = n × A. <br/><span className="text-slate-500">उदा. 5 जणांची सरासरी 20 ➔ एकूण बेरीज = 100.</span></li>
               <li><strong>भविष्यातील सरासरी:</strong> x वर्षांनंतर n व्यक्तींची सरासरी A + x होते. <br/><span className="text-slate-500">उदा. आज सरासरी 25 आहे, 3 वर्षांनंतर सरासरी 28 होईल.</span></li>
               <li><strong>भूतकाळातील सरासरी:</strong> x वर्षांपूर्वी n व्यक्तींची सरासरी A - x होती. <br/><span className="text-slate-500">उदा. आज सरासरी 30 आहे, 5 वर्षांपूर्वी सरासरी 25 होती.</span></li>
@@ -59,13 +60,13 @@ export const quantMiscLessons = [
               <li><strong>व्यक्ती गेल्यावर (घट):</strong> व्यक्ती सोडून गेल्यावर सरासरी कमी झाल्यास: गेलेल्या व्यक्तीचे वय = जुनी सरासरी + (उरलेले व्यक्ती × सरासरीतील घट). <br/><span className="text-slate-500">उदा. 5 जणांची सरासरी 20, 1 गेल्याने सरासरी 19 झाली ➔ गेलेला = 20 + (4×1) = 24.</span></li>
               <li><strong>बदली (Replacement):</strong> एका व्यक्तीच्या जागी दुसरी व्यक्ती आल्यास: नवीन व्यक्तीचे वय = जुन्या व्यक्तीचे वय ± (एकूण व्यक्ती × सरासरीतील बदल). <br/><span className="text-slate-500">उदा. 20 वर्षाच्या मुलाऐवजी नवीन आल्याने 10 जणांची सरासरी 2 ने वाढली ➔ नवीन = 20 + (10×2) = 40.</span></li>
               <li><strong>लग्नाची सरासरी:</strong> लग्नाच्या वेळी सरासरी A होती, t वर्षांनंतर जोडप्याची बेरीज = 2 × (A + t). <br/><span className="text-slate-500">उदा. लग्नावेळी सरासरी 24, 5 वर्षानंतर बेरीज = 2×(24+5) = 58.</span></li>
-            </ul>
+            </ol>
           </div>
 
           {/* Category 4 */}
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
             <h4 className="font-bold text-blue-800 text-lg mb-3">भाग ४: पटीवरील ट्रिक्स (Multiplicative 'N times' Tricks)</h4>
-            <ul className="list-decimal pl-5 space-y-3 text-sm" start={31}>
+            <ol className="list-decimal pl-5 space-y-3 text-sm" start={31}>
               <li><strong>"n पट" सूत्र:</strong> जर आज A हा B च्या n पट असेल आणि t वर्षांनंतर m पट होईल, तर B चे आजचे वय = t(m-1) / (n-m). <br/><span className="text-slate-500">उदा. आज 3 पट, 10 वर्षानंतर 2 पट ➔ B = 10(2-1)/(3-2) = 10.</span></li>
               <li><strong>भूतकाळातील पट:</strong> जर t वर्षांपूर्वी A हा B च्या n पट होता आणि आज m पट आहे, तर B चे आजचे वय = [t(n-1) / (n-m)] × m. <br/><span className="text-slate-500">उदा. 5 वर्षांपूर्वी 4 पट, आज 3 पट ➔ B = [5(4-1)/(4-3)] × 1 = 15.</span></li>
               <li><strong>समान पट:</strong> A च्या वयाची दुप्पट = B च्या वयाची तिप्पट (2A = 3B) ➔ A:B = 3:2. <br/><span className="text-slate-500">उदा. 4A = 5B ➔ A:B = 5:4.</span></li>
@@ -76,13 +77,13 @@ export const quantMiscLessons = [
               <li><strong>पटीपेक्षा कमी:</strong> A चे वय B च्या n पट पेक्षा x ने कमी आहे ➔ A = nB - x. <br/><span className="text-slate-500">उदा. A चे वय B च्या तिप्पट पेक्षा 2 ने कमी आहे ➔ A = 3B - 2.</span></li>
               <li><strong>वर्ग पट:</strong> वडिलांचे वय मुलाच्या वयाच्या वर्गाइतके (Square) आहे ➔ F = S². (पर्यायांवरून सोडवा). <br/><span className="text-slate-500">उदा. मुलगा 6, वडील 36 (6²).</span></li>
               <li><strong>संयुक्त पट:</strong> जर A चे वय B च्या x/y पट आणि B चे वय C च्या p/q पट असेल, तर A:B:C = xp : yp : yq. <br/><span className="text-slate-500">उदा. A=1/2 B, B=2/3 C ➔ A:B:C = 1×2 : 2×2 : 2×3 = 2:4:6 = 1:2:3.</span></li>
-            </ul>
+            </ol>
           </div>
 
           {/* Category 5 */}
           <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
             <h4 className="font-bold text-blue-800 text-lg mb-3">भाग ५: अत्यंत प्रगत आणि तार्किक ट्रिक्स (Extreme Advanced & Logical)</h4>
-            <ul className="list-decimal pl-5 space-y-3 text-sm" start={41}>
+            <ol className="list-decimal pl-5 space-y-3 text-sm" start={41}>
               <li><strong>समान लहान/मोठा:</strong> A हा B पेक्षा जेवढा मोठा आहे, तेवढाच C पेक्षा लहान आहे ➔ 2A = B + C ➔ A = (B + C) / 2. <br/><span className="text-slate-500">उदा. राम शामपेक्षा जेवढा मोठा, तेवढाच हरीपेक्षा लहान. शाम+हरी=50 ➔ राम=25.</span></li>
               <li><strong>जन्मावेळचे वय:</strong> "A चे वय त्याच्या जन्माच्या वेळी B च्या आजच्या वयाइतके होते" ➔ A चे आजचे वय = 2 × B चे आजचे वय. <br/><span className="text-slate-500">उदा. वडिलांचे वय मुलाच्या जन्मावेळी मुलाच्या आजच्या वयाइतके होते. मुलगा 20 ➔ वडील 40.</span></li>
               <li><strong>बेरीज आणि फरक:</strong> दोन व्यक्तींच्या वयांची बेरीज त्यांच्या फरकाच्या n पट आहे ➔ A:B = (n+1):(n-1). <br/><span className="text-slate-500">उदा. बेरीज फरकाच्या 5 पट आहे ➔ A:B = (5+1):(5-1) = 6:4 = 3:2.</span></li>
@@ -93,7 +94,7 @@ export const quantMiscLessons = [
               <li><strong>समांतर श्रेणी (AP):</strong> A, B, C ची वये समांतर श्रेणीत आहेत ➔ 2B = A + C. <br/><span className="text-slate-500">उदा. वये 10, 15, 20 आहेत ➔ 2(15) = 10 + 20.</span></li>
               <li><strong>भूमितीय श्रेणी (GP):</strong> A, B, C ची वये भूमितीय श्रेणीत आहेत ➔ B² = A × C. <br/><span className="text-slate-500">उदा. वये 4, 8, 16 आहेत ➔ 8² = 4 × 16.</span></li>
               <li><strong>सर्वात जलद पद्धत (Option Elimination):</strong> वयाची कोणतीही अत्यंत कठीण उदाहरणे सोडवण्याची सर्वात जलद पद्धत म्हणजे दिलेल्या अटी (Conditions) थेट पर्यायांमध्ये (Options) टाकून तपासणे. समीकरण मांडण्याची गरज पडत नाही. <br/><span className="text-slate-500">उदा. "10 वर्षांनंतर वय दुप्पट होईल" ➔ पर्याय 10 तपासा: 10+10 = 20 (दुप्पट झाले).</span></li>
-            </ul>
+            </ol>
           </div>
         </div>
       </div>
@@ -102,43 +103,7 @@ export const quantMiscLessons = [
   {
     title: "2. मिश्रण आणि प्रमाण (Mixture & Alligation)",
     icon: Layers,
-    content: (
-      <div className="space-y-6 text-slate-700 leading-relaxed">
-        <p className="text-lg font-medium text-slate-900">मिश्रण आणि Alligation च्या अत्यंत प्रगत ट्रिक्स</p>
-        
-        <div className="space-y-4">
-          <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
-            <h4 className="font-bold text-blue-800 text-lg">1. Alligation Rule (अॅलिगेशन नियम)</h4>
-            <p className="mt-2 text-sm">दोन वेगवेगळ्या किमतीच्या/प्रमाणाच्या वस्तू एकत्र करून नवीन मिश्रण तयार केले जाते, तेव्हा त्यांचे प्रमाण काढण्यासाठी.</p>
-            <div className="bg-white p-3 border rounded mt-2 font-mono text-blue-700 text-center text-sm">
-              स्वस्त (C) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; महाग (D)<br/>
-              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; मिश्रण (M)<br/>
-              (D - M) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; (M - C)
-            </div>
-            <p className="text-sm mt-2 font-semibold">गुणोत्तर = (D - M) : (M - C)</p>
-            <p className="text-sm mt-1"><span className="text-slate-500">उदा. 40 रु/किलो आणि 60 रु/किलो तांदूळ एकत्र करून 50 रु/किलो मिश्रण बनवायचे असल्यास: (60-50) : (50-40) = 10:10 = 1:1 प्रमाणात मिसळावे.</span></p>
-          </div>
-
-          <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
-            <h4 className="font-bold text-blue-800 text-lg">2. Repeated Dilution Formula (पुन्हा पुन्हा मिश्रण बदलणे)</h4>
-            <p className="mt-2 text-sm">एका पात्रातून 'x' लिटर शुद्ध द्रव (उदा. दूध) काढून तेवढेच पाणी टाकले, आणि ही प्रक्रिया 'n' वेळा केली, तर शेवटी उरलेले शुद्ध द्रव:</p>
-            <div className="bg-white p-3 border rounded mt-2 font-mono text-blue-700 text-sm">
-              Final Quantity = Initial Quantity × (1 - x / Initial)<sup>n</sup>
-            </div>
-            <p className="text-sm mt-2"><span className="text-slate-500">उदा. 50 लिटर दुधातून 5 लिटर दूध काढून पाणी टाकले. ही प्रक्रिया 2 वेळा केली. ➔ Final Milk = 50 × (1 - 5/50)² = 50 × (9/10)² = 50 × 0.81 = 40.5 लिटर.</span></p>
-          </div>
-
-          <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg">
-            <h4 className="font-bold text-blue-800 text-lg">3. नफा मिळवण्यासाठी पाणी मिसळणे (Free Water Trick)</h4>
-            <p className="mt-2 text-sm">जर दुधात पाणी मिसळून ते खरेदी किमतीलाच (Cost Price) विकले आणि P% नफा झाला, तर:</p>
-            <div className="bg-white p-3 border rounded mt-2 font-mono text-blue-700 text-sm">
-              दूध : पाणी = 100 : P
-            </div>
-            <p className="text-sm mt-2"><span className="text-slate-500">उदा. खरेदी किमतीलाच दूध विकून 25% नफा हवा असल्यास, दूध:पाणी = 100:25 = 4:1 प्रमाणात मिसळावे.</span></p>
-          </div>
-        </div>
-      </div>
-    )
+    content: mixtureContent
   },
   {
     title: "3. भागीदारी (Partnership Advanced)",

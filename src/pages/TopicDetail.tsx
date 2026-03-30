@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ArrowLeft, BookOpen, Calculator, Hash, Divide, FunctionSquare, ChevronRight, Binary, Sigma, Zap, Layers, Cpu, Network, Lightbulb } from "lucide-react";
 import { numberSystemLessons } from "@/data/numberSystemLessons";
 import { quantMiscLessons } from "@/data/quantMiscLessons";
+import { timeAndWorkLessons } from "@/data/timeAndWorkLessons";
 
 export default function TopicDetail() {
   const { id } = useParams();
@@ -17,6 +18,9 @@ export default function TopicDetail() {
   if (id === "1") {
     lessons = numberSystemLessons;
     topicTitle = "Number System";
+  } else if (id === "10") {
+    lessons = timeAndWorkLessons;
+    topicTitle = "Time & Work";
   } else if (id === "19") {
     lessons = quantMiscLessons;
     topicTitle = "Quantitative Aptitude Misc";
@@ -24,7 +28,7 @@ export default function TopicDetail() {
     return (
       <div className="max-w-4xl mx-auto space-y-6 text-center py-20">
         <h2 className="text-2xl font-bold">या विषयाचा अभ्यासक्रम लवकरच उपलब्ध होईल!</h2>
-        <p className="text-slate-500 mt-2">सध्या फक्त "Number System" आणि "Quantitative Aptitude Misc" चा प्रगत अभ्यासक्रम उपलब्ध आहे.</p>
+        <p className="text-slate-500 mt-2">सध्या फक्त "Number System", "Time & Work" आणि "Quantitative Aptitude Misc" चा प्रगत अभ्यासक्रम उपलब्ध आहे.</p>
         <Button onClick={() => navigate("/topics")} className="mt-4">मागे जा</Button>
       </div>
     );
