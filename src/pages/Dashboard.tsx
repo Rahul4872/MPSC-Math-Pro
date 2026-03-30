@@ -28,9 +28,9 @@ export default function Dashboard() {
             <BookOpenIcon className="h-4 w-4 text-slate-500" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">4/12</div>
+            <div className="text-2xl font-bold">5/19</div>
             <p className="text-xs text-slate-500 mt-1">पूर्ण झालेले विषय</p>
-            <Progress value={33} className="mt-3" />
+            <Progress value={26} className="mt-3" />
           </CardContent>
         </Card>
         <Card>

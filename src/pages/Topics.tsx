@@ -153,9 +153,9 @@ const topics = [
     id: 19,
     title: "19. Quantitative Aptitude Misc",
     description: "Ages problems, Mixture & Alligation, Partnership advanced, Calendar & Clock",
-    progress: 0,
-    totalLessons: 8,
-    completedLessons: 0,
+    progress: 100,
+    totalLessons: 5,
+    completedLessons: 5,
   }
 ];
 
